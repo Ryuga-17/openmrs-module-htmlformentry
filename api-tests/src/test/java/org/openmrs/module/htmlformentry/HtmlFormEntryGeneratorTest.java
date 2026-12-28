@@ -27,7 +27,7 @@ public class HtmlFormEntryGeneratorTest extends BaseHtmlFormEntryTest {
 	
 	private String pageCss = "<style>.pageHeader {overflow: hidden;border: 1px solid #ccc;border-bottom: 5px solid #66a3ff;background-color: #f1f1f1;}.pageHeader button {border-radius: 15px 15px 0px 0px;background-color: lightblue;border-top: 5px solid #f1f1f1;float: left;outline: none;cursor: pointer;padding: 14px 16px;transition: 0.3s;}.pageHeader button.active {background-color: #66a3ff;}.pageHeader button:hover {background-color: #ddd;}.content {display: none;overflow: hidden;padding: 10px;}.next {float: right;}.previous {float: left;}</style>";
 	
-	private String pageJs1 = "<script src=\"/openmrs/moduleResources/htmlformentry/jquery-3.4.1.min.js?v=2.3.0\" type=\"text/javascript\"></script>";
+	private String pageJs1 = "<script src=\"/openmrs/moduleResources/htmlformentry/jquery-3.7.1.min.js?v=2.3.0\" type=\"text/javascript\"></script>";
 	
 	private String jsNoConflict = "<script type=\"text/javascript\">var jQ3 = $.noConflict(true);</script>";
 	

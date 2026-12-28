@@ -172,7 +172,7 @@ public class HtmlFormEntryGenerator implements TagHandler {
 		style.appendChild(doc.createTextNode(css));
 		
 		org.w3c.dom.Element js1 = doc.createElement("script");
-		js1.setAttribute("src", "/openmrs/moduleResources/htmlformentry/jquery-3.4.1.min.js?v=2.3.0");
+		js1.setAttribute("src", "/openmrs/moduleResources/htmlformentry/jquery-3.7.1.min.js?v=2.3.0");
 		js1.setAttribute("type", "text/javascript");
 		
 		org.w3c.dom.Element jsNoConflict = doc.createElement("script");
